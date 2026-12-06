@@ -1,0 +1,170 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R 4 0 R] /Count 2 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 842 595] /Resources << /Font << /F1 5 0 R /F2 6 0 R >> >> /Contents 7 0 R >>
+endobj
+4 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 842 595] /Resources << /Font << /F1 5 0 R /F2 6 0 R >> >> /Contents 8 0 R >>
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+6 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+7 0 obj
+<< /Length 5928 >>
+stream
+0.0627 0.1059 0.1725 rg 0 0 842 595 re f
+0.5569 0.7373 0.9804 rg BT /F2 10 Tf 1 0 0 1 36 553 Tm (ENGINEERING SOFTWARE / PROJECT SHOWCASE) Tj ET
+1.0000 1.0000 1.0000 rg BT /F2 49 Tf 1 0 0 1 36 481 Tm (PIKDM 2.0) Tj ET
+0.8627 0.9098 0.9725 rg BT /F1 19 Tf 1 0 0 1 38 448 Tm (Engineering document control and CAD workflow automation for SOLIDWORKS.) Tj ET
+0.1137 0.1882 0.2941 rg 36 354 770 58 re f
+0.8627 0.9098 0.9725 rg BT /F1 15 Tf 1 0 0 1 50 385 Tm (A Windows desktop PDM project for mechanical engineering teams: controlled revisions,) Tj ET
+0.8627 0.9098 0.9725 rg BT /F1 15 Tf 1 0 0 1 50 364.75 Tm (coordinated approvals and reliable CAD document management.) Tj ET
+0.9608 0.9686 0.9843 rg 36 52 552 290 re f
+0.0941 0.1608 0.2510 rg 36 313 552 29 re f
+1.0000 1.0000 1.0000 rg BT /F2 12 Tf 1 0 0 1 46 323 Tm (PIKDM 2.0) Tj ET
+0.7176 0.7843 0.8745 rg BT /F1 8 Tf 1 0 0 1 442 324 Tm (ILLUSTRATIVE WORKSPACE) Tj ET
+0.9137 0.9333 0.9647 rg 36 52 92 261 re f
+0.3255 0.4039 0.4941 rg BT /F2 8 Tf 1 0 0 1 46 291 Tm (WORKSPACE) Tj ET
+0.3255 0.4039 0.4941 rg BT /F1 10 Tf 1 0 0 1 47 272 Tm (Tasks) Tj ET
+0.8353 0.8980 0.9882 rg 41 237 82 25 re f
+0.1294 0.3765 0.7137 rg BT /F2 10 Tf 1 0 0 1 47 247 Tm (Documents) Tj ET
+0.3255 0.4039 0.4941 rg BT /F1 10 Tf 1 0 0 1 47 222 Tm (Projects) Tj ET
+0.3255 0.4039 0.4941 rg BT /F1 10 Tf 1 0 0 1 47 197 Tm (History) Tj ET
+0.3255 0.4039 0.4941 rg BT /F1 10 Tf 1 0 0 1 47 172 Tm (Settings) Tj ET
+0.0902 0.1569 0.2392 rg BT /F2 15 Tf 1 0 0 1 139 286 Tm (Documents) Tj ET
+0.3255 0.4039 0.4941 rg BT /F1 8 Tf 1 0 0 1 139 273 Tm (Example project / Mechanical assembly) Tj ET
+1.0000 1.0000 1.0000 rg 139 246 233 19 re f
+0.3255 0.4039 0.4941 rg BT /F1 8 Tf 1 0 0 1 145 253 Tm (Search by document number or name) Tj ET
+0.3255 0.4039 0.4941 rg BT /F2 8 Tf 1 0 0 1 139 227 Tm (DOCUMENT) Tj ET
+0.3255 0.4039 0.4941 rg BT /F2 8 Tf 1 0 0 1 306 227 Tm (STATE) Tj ET
+0.8745 0.9176 1.0000 rg 136 196 238 25 re f
+0.0902 0.1569 0.2392 rg BT /F2 9 Tf 1 0 0 1 141 209 Tm (DEMO-100 Mounting assembly) Tj ET
+0.3255 0.4039 0.4941 rg BT /F1 8 Tf 1 0 0 1 307 210 Tm (In review) Tj ET
+0.8588 0.8863 0.9255 RG 1.2 w 139 196 m 372 196 l S
+0.0902 0.1569 0.2392 rg BT /F1 9 Tf 1 0 0 1 141 180 Tm (DEMO-101 Support bracket) Tj ET
+0.3255 0.4039 0.4941 rg BT /F1 8 Tf 1 0 0 1 307 181 Tm (Approved) Tj ET
+0.8588 0.8863 0.9255 RG 1.2 w 139 167 m 372 167 l S
+0.0902 0.1569 0.2392 rg BT /F1 9 Tf 1 0 0 1 141 151 Tm (DEMO-102 Cover plate) Tj ET
+0.3255 0.4039 0.4941 rg BT /F1 8 Tf 1 0 0 1 307 152 Tm (In work) Tj ET
+0.8588 0.8863 0.9255 RG 1.2 w 139 138 m 372 138 l S
+0.0902 0.1569 0.2392 rg BT /F1 9 Tf 1 0 0 1 141 122 Tm (DEMO-103 Fastener set) Tj ET
+0.3255 0.4039 0.4941 rg BT /F1 8 Tf 1 0 0 1 307 123 Tm (Approved) Tj ET
+0.8588 0.8863 0.9255 RG 1.2 w 139 109 m 372 109 l S
+0.0902 0.1569 0.2392 rg BT /F1 9 Tf 1 0 0 1 141 93 Tm (DEMO-104 Assembly drawing) Tj ET
+0.3255 0.4039 0.4941 rg BT /F1 8 Tf 1 0 0 1 307 94 Tm (In review) Tj ET
+0.8588 0.8863 0.9255 RG 1.2 w 139 80 m 372 80 l S
+1.0000 1.0000 1.0000 rg 382 52 206 261 re f
+0.3255 0.4039 0.4941 rg BT /F1 9 Tf 1 0 0 1 393 290 Tm (DEMO-100) Tj ET
+0.0902 0.1569 0.2392 rg BT /F2 15 Tf 1 0 0 1 393 270 Tm (Mounting assembly) Tj ET
+0.1294 0.3765 0.7137 rg BT /F2 9 Tf 1 0 0 1 393 246 Tm (Overview     BOM     Review     History) Tj ET
+0.9412 0.9569 0.9804 rg 393 161 182 74 re f
+0.7216 0.8000 0.8824 rg 0.3333 0.4510 0.5765 RG 1 w 417 195 m 468 222 l 546 199 l 495 171 l h B
+0.6196 0.7176 0.8157 rg 0.3333 0.4510 0.5765 RG 1 w 417 195 m 495 171 l 495 165 l 417 189 l h B
+0.5569 0.6627 0.7725 rg 0.3333 0.4510 0.5765 RG 1 w 495 171 m 546 199 l 546 193 l 495 165 l h B
+0.7725 0.8392 0.9098 rg 0.3333 0.4510 0.5765 RG 1 w 455 205 m 455 221 l 470 230 l 470 213 l h B
+0.6196 0.7176 0.8157 rg 0.3333 0.4510 0.5765 RG 1 w 470 230 m 482 224 l 482 207 l 470 213 l h B
+0.7725 0.8392 0.9098 rg 0.3333 0.4510 0.5765 RG 1 w 500 190 m 500 206 l 515 215 l 515 198 l h B
+0.6196 0.7176 0.8157 rg 0.3333 0.4510 0.5765 RG 1 w 515 215 m 527 209 l 527 193 l 515 198 l h B
+0.3255 0.4039 0.4941 rg BT /F1 9 Tf 1 0 0 1 393 138 Tm (Working version) Tj ET
+0.0902 0.1569 0.2392 rg BT /F2 9 Tf 1 0 0 1 558 138 Tm (04) Tj ET
+0.3255 0.4039 0.4941 rg BT /F1 9 Tf 1 0 0 1 393 120 Tm (Released version) Tj ET
+0.0902 0.1569 0.2392 rg BT /F2 9 Tf 1 0 0 1 558 120 Tm (03) Tj ET
+0.3255 0.4039 0.4941 rg BT /F1 9 Tf 1 0 0 1 393 102 Tm (State) Tj ET
+0.5373 0.3608 0.0353 rg BT /F2 9 Tf 1 0 0 1 529 102 Tm (In review) Tj ET
+0.1294 0.3765 0.7137 rg 393 69 87 21 re f
+1.0000 1.0000 1.0000 rg BT /F2 9 Tf 1 0 0 1 409 76 Tm (Open in CAD) Tj ET
+0.9333 0.9529 0.9765 rg 488 69 87 21 re f
+0.3255 0.4039 0.4941 rg BT /F1 9 Tf 1 0 0 1 504 76 Tm (View history) Tj ET
+0.5569 0.7373 0.9804 rg BT /F2 10 Tf 1 0 0 1 610 322 Tm (THE PROBLEM) Tj ET
+0.8627 0.9098 0.9725 rg BT /F1 13 Tf 1 0 0 1 610 301 Tm (Shared folders do not) Tj ET
+0.8627 0.9098 0.9725 rg BT /F1 13 Tf 1 0 0 1 610 283 Tm (reliably manage ownership,) Tj ET
+0.8627 0.9098 0.9725 rg BT /F1 13 Tf 1 0 0 1 610 265 Tm (revision history or) Tj ET
+0.8627 0.9098 0.9725 rg BT /F1 13 Tf 1 0 0 1 610 247 Tm (engineering approvals.) Tj ET
+0.5569 0.7373 0.9804 rg BT /F2 10 Tf 1 0 0 1 610 214 Tm (THE APPROACH) Tj ET
+0.8627 0.9098 0.9725 rg BT /F1 13 Tf 1 0 0 1 610 193 Tm (A coordinated desktop) Tj ET
+0.8627 0.9098 0.9725 rg BT /F1 13 Tf 1 0 0 1 610 175 Tm (workflow with a shared file) Tj ET
+0.8627 0.9098 0.9725 rg BT /F1 13 Tf 1 0 0 1 610 157 Tm (vault and CAD integration.) Tj ET
+0.6627 0.7412 0.8431 rg BT /F1 10 Tf 1 0 0 1 610 115 Tm (Status: 2.0 is undergoing audit) Tj ET
+0.6627 0.7412 0.8431 rg BT /F1 10 Tf 1 0 0 1 610 100 Tm (and acceptance testing.) Tj ET
+0.6627 0.7412 0.8431 rg BT /F1 8 Tf 1 0 0 1 37 43 Tm (Illustrative reconstruction using fictional data; not a live application screenshot.) Tj ET
+0.6157 0.6902 0.7882 rg BT /F2 9 Tf 1 0 0 1 36 21 Tm (PIKDM 2.0 / PUBLIC PROJECT OVERVIEW) Tj ET
+0.6157 0.6902 0.7882 rg BT /F2 9 Tf 1 0 0 1 785 21 Tm (01) Tj ET
+endstream
+endobj
+8 0 obj
+<< /Length 3964 >>
+stream
+0.9608 0.9686 0.9843 rg 0 0 842 595 re f
+0.1294 0.3765 0.7137 rg BT /F2 10 Tf 1 0 0 1 36 556 Tm (PRODUCT & TECHNICAL OVERVIEW) Tj ET
+0.0902 0.1569 0.2392 rg BT /F2 29 Tf 1 0 0 1 36 515 Tm (A controlled engineering workflow) Tj ET
+1.0000 1.0000 1.0000 rg 36 412 377 82 re f
+0.0902 0.1569 0.2392 rg BT /F2 14 Tf 1 0 0 1 50 469 Tm (01  Document control) Tj ET
+0.3255 0.4039 0.4941 rg BT /F1 11 Tf 1 0 0 1 50 450 Tm (Check-out/check-in, exclusive editing, version history) Tj ET
+0.3255 0.4039 0.4941 rg BT /F1 11 Tf 1 0 0 1 50 435 Tm (and non-destructive rollback.) Tj ET
+1.0000 1.0000 1.0000 rg 425 412 377 82 re f
+0.0902 0.1569 0.2392 rg BT /F2 14 Tf 1 0 0 1 439 469 Tm (02  CAD integration) Tj ET
+0.3255 0.4039 0.4941 rg BT /F1 11 Tf 1 0 0 1 439 450 Tm (SOLIDWORKS properties, assembly dependencies) Tj ET
+0.3255 0.4039 0.4941 rg BT /F1 11 Tf 1 0 0 1 439 435 Tm (and drawing relationships.) Tj ET
+1.0000 1.0000 1.0000 rg 36 321 377 82 re f
+0.0902 0.1569 0.2392 rg BT /F2 14 Tf 1 0 0 1 50 378 Tm (03  Engineering review) Tj ET
+0.3255 0.4039 0.4941 rg BT /F1 11 Tf 1 0 0 1 50 359 Tm (Role-based approval, recorded change reasons) Tj ET
+0.3255 0.4039 0.4941 rg BT /F1 11 Tf 1 0 0 1 50 344 Tm (and protected approved documents.) Tj ET
+1.0000 1.0000 1.0000 rg 425 321 377 82 re f
+0.0902 0.1569 0.2392 rg BT /F2 14 Tf 1 0 0 1 439 378 Tm (04  2.0 development) Tj ET
+0.3255 0.4039 0.4941 rg BT /F1 11 Tf 1 0 0 1 439 359 Tm (Redesigned desktop workspace, released packages,) Tj ET
+0.3255 0.4039 0.4941 rg BT /F1 11 Tf 1 0 0 1 439 344 Tm (PDF attachments and work estimation.) Tj ET
+0.1294 0.3765 0.7137 rg BT /F2 10 Tf 1 0 0 1 36 292 Tm (ARCHITECTURE) Tj ET
+0.8863 0.9216 0.9725 rg 36 225 182 57 re f
+0.0902 0.1569 0.2392 rg BT /F2 13 Tf 1 0 0 1 48 260 Tm (Desktop UI) Tj ET
+0.3255 0.4039 0.4941 rg BT /F1 10 Tf 1 0 0 1 48 243 Tm (Electron) Tj ET
+0.8863 0.9216 0.9725 rg 243 225 182 57 re f
+0.0902 0.1569 0.2392 rg BT /F2 13 Tf 1 0 0 1 255 260 Tm (PDM core) Tj ET
+0.3255 0.4039 0.4941 rg BT /F1 10 Tf 1 0 0 1 255 243 Tm (C# / .NET 4.8) Tj ET
+0.8863 0.9216 0.9725 rg 450 225 182 57 re f
+0.0902 0.1569 0.2392 rg BT /F2 13 Tf 1 0 0 1 462 260 Tm (File vault) Tj ET
+0.3255 0.4039 0.4941 rg BT /F1 10 Tf 1 0 0 1 462 243 Tm (Versions + metadata) Tj ET
+0.8863 0.9216 0.9725 rg 657 225 149 57 re f
+0.0902 0.1569 0.2392 rg BT /F2 13 Tf 1 0 0 1 669 260 Tm (CAD integration) Tj ET
+0.3255 0.4039 0.4941 rg BT /F1 10 Tf 1 0 0 1 669 243 Tm (SOLIDWORKS / COM) Tj ET
+0.1294 0.3765 0.7137 RG 1.2 w 221 254 m 240 254 l S
+0.1294 0.3765 0.7137 RG 1.2 w 235 258 m 240 254 l S
+0.1294 0.3765 0.7137 RG 1.2 w 235 250 m 240 254 l S
+0.1294 0.3765 0.7137 RG 1.2 w 428 254 m 447 254 l S
+0.1294 0.3765 0.7137 RG 1.2 w 442 258 m 447 254 l S
+0.1294 0.3765 0.7137 RG 1.2 w 442 250 m 447 254 l S
+0.3255 0.4039 0.4941 rg BT /F1 10.5 Tf 1 0 0 1 36 206.5 Tm (The PDM core connects to SOLIDWORKS through COM and uses a shared file vault rather than a dedicated database server.) Tj ET
+0.3255 0.4039 0.4941 rg BT /F1 10.5 Tf 1 0 0 1 36 192.5 Tm (The project targets SOLIDWORKS 2011 and 2026 compatibility.) Tj ET
+1.0000 1.0000 1.0000 rg 36 73 770 102 re f
+0.1294 0.3765 0.7137 rg BT /F2 10 Tf 1 0 0 1 50 153 Tm (VERIFICATION & RELEASE STATUS) Tj ET
+0.0902 0.1569 0.2392 rg BT /F1 12 Tf 1 0 0 1 50 132 Tm (Project documentation describes over 1,100 legacy-core checks, with additional tests for concurrency, rollback,) Tj ET
+0.0902 0.1569 0.2392 rg BT /F1 12 Tf 1 0 0 1 50 116 Tm (CAD integration and UI behavior. The development log records tests in SOLIDWORKS 2026. Final 2.0 acceptance) Tj ET
+0.0902 0.1569 0.2392 rg BT /F1 12 Tf 1 0 0 1 50 100 Tm (is still pending; these are documented checks, not independent certification.) Tj ET
+0.1294 0.3765 0.7137 rg BT /F2 11 Tf 1 0 0 1 36 49 Tm (Developer profile: github.com/kucherenkucheren-droid) Tj ET
+0.3255 0.4039 0.4941 rg BT /F2 9 Tf 1 0 0 1 36 21 Tm (PIKDM 2.0 / PUBLIC PROJECT OVERVIEW) Tj ET
+0.3255 0.4039 0.4941 rg BT /F2 9 Tf 1 0 0 1 785 21 Tm (02) Tj ET
+endstream
+endobj
+xref
+0 9
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000121 00000 n 
+0000000257 00000 n 
+0000000393 00000 n 
+0000000463 00000 n 
+0000000538 00000 n 
+0000006517 00000 n 
+trailer
+<< /Size 9 /Root 1 0 R >>
+startxref
+10532
+%%EOF
